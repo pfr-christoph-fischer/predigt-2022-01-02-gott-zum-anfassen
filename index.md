@@ -10,9 +10,9 @@ series: Weihnachtszeit 2021-22
 summary: "In einer immer komplexeren Welt überfordern uns viele Themen. Gott auch? Schließlich ist er unendlich, ewig und noch unergründlicher als alles, was wir kennen. Aber in Jesus wird er Mensch. Gott wird anfassbar. An Jesus sehe ich, wie Gott in mein Leben hineinpasst."
 source: pfarrplaner
 source_id: "234@www.pfarrplaner.de"
-cover: cover.jpg
+cover: gott-zum-anfassen.jpg
 cover_alt: "Titelbild zur Predigt \"Gott zum Anfassen\"."
-audio: audio.mp3
+audio: gott-zum-anfassen.mp3
 audio_duration: "10:27"
 legacy_id: 234
 events:
